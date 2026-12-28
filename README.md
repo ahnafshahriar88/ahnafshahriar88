@@ -25,6 +25,6 @@ Student at Notre Dame College, Dhaka (HSC 2028). In my free time, I play Minecra
 ## Contact
 
 - Email: ahnafshahriar888@gmail.com
-- LinkedIn: [ahnaf-shahriar-ndc](https://www.linkedin.com/in/ahnaf-shahriar-ndc/)
+- LinkedIn: [ahnafshahriar88](https://www.linkedin.com/in/ahnafshahriar88/)
 - Instagram: [@ahnaf_5221](https://www.instagram.com/ahnaf_5221/)
 - Facebook: [Ahnaf Shahriar](https://www.facebook.com/profile.php?id=100087681282723)

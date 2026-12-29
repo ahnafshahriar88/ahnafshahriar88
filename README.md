@@ -1,3 +1,5 @@
+<p align="center"><img src="name-banner.svg" alt="AHNAF SHAHRIAR" width="100%"></p>
+
 # Ahnaf Shahriar
 
 I am a student at Notre Dame College, Dhaka. Design, web & AI are things I love doing alongside my studies.

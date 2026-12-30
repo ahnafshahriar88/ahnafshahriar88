@@ -17,7 +17,7 @@ I've automated roughly <b>60% of my everyday workflow with AI</b>, with several 
 </p>
 
 <p align="center">
-🔭 Currently working on <b><a href="https://ahnafshahriar88.github.io/exam-preparation-tracker/">Exam Preparation Tracker</a></b> & <b><a href="https://goods4u.odoo.com">Goods 4U</a></b><br>
+🔭 Currently working on <b><a href="https://examtracker.runs-on.dev">Exam Preparation Tracker</a></b> & <b><a href="https://goods4u.odoo.com">Goods 4U</a></b><br>
 🌱 Always learning and experimenting with new tech<br>
 💡 Open to <b>collaboration, partnerships,</b> and <b>interesting projects</b>
 </p>
